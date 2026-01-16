@@ -1,0 +1,362 @@
+body{
+    background: linear-gradient(to right, #ffcc00, #ff9900);
+}
+ul.navbar-nav>li>a{
+    border: 1px;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+   
+}
+ul.navbar-nav>li.nav-item.dropdown>.dropdown-menu>li>a{
+    letter-spacing: 0.15rem;
+}
+ul.navbar-nav>li>a:hover{
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+.nav-item{
+    margin-left: 1px;
+     font-weight: 500;
+}
+.bg-body-tertiary{
+    background: linear-gradient(to right, #ffcc00, #ff9900) !important; 
+    border: 1px solid black;
+}
+.dropdown-menu{
+    background: linear-gradient(to right, #ffcc00, #ff9900);
+}
+.dropdown-item:hover{
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    background: linear-gradient(to right, #ffcc00, #ff9900);
+}
+.sace {
+    width: 80px;
+    height: 95px;
+    background: linear-gradient(to right, #ff9900, #ffee00);
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    margin: 0.5px;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    display: inline-block;
+    margin-top: 10px;
+    cursor: pointer;
+    
+    
+}
+.sace:active{
+    animation: saceokretanje 2s linear infinite;
+}
+@keyframes saceokretanje {
+    0% {
+        transform: rotate(0deg);
+    }
+    50% {
+        transform: rotate(180deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+#sacecontainer{
+    display: flex;
+    justify-content: left;
+    
+}
+.centriranoslovo{
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+    
+}
+#contact-submit-btn{
+    margin-bottom: 40px;
+}
+.photo-gallery{
+    color: #313437;
+    
+}
+.photo-gallery .photos{
+    padding-bottom: 20px;
+    
+}
+.photo-gallery .item{
+    padding-bottom: 30px;
+}
+.img-fluid{
+    border: 2PX solid black;
+}
+.accordion-button{
+    background: linear-gradient(to right, #ffee00, #ff9900);
+}
+.accordion-item{
+    background: linear-gradient(to right, #ff9900, #ffee00);
+}
+#saznajvisedugme {
+    border-radius: 4px;
+    background: linear-gradient(to right, #ff8400, #ff0000);
+    border: none;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 25px;
+    padding: 16px;
+    width: 220px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 36px;
+    box-shadow: 0 30px 40px -8px rgba(0, 0, 0,.7);
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+}
+#saznajvisedugme{
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+#saznajvisedugme:after {
+    
+    content: '»';
+    position: absolute;
+    opacity: 0;  
+    top: 14px;
+    right: -20px;
+    transition: 0.5s;
+}
+#saznajvisedugme:hover{
+    
+    padding-right: 24px;
+    padding-left:8px;
+}
+#saznajvisedugme:hover:after {
+    opacity: 1;
+    right: 10px;
+}
+#thumbnails{
+    margin: 45rem 0 40px 7rem;
+    
+   
+}
+.textcard{
+    position: absolute;
+    margin: 100px 0 0 3rem;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+}
+
+.iznadhypertext{
+    position: absolute;
+    margin: 80px 0 0 70px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16pt;
+    font-weight: bold;
+    color: white;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                -1px -1px 0 #000; 
+}
+.textcard:hover{
+    color: #ff9900;
+    transform: scale(1.1);
+    transition: 0.5s;
+ 
+    
+    
+
+}
+.card{
+    background: linear-gradient(to right, #ff9900, #ffee00);
+    box-shadow: 30px 30px 40px 8px rgba(0, 0, 0,.7);
+    border: 1px solid black;
+}
+.img-fluid:hover{
+    transform: scale(1.1);
+    transition: 0.1s;
+}
+.ikona{
+    height: 100px;
+    width: 100px;
+    
+    
+}
+.ikona:hover{
+    color: red;
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.ikonice{
+    padding: 6rem 0 2rem 0 ;  
+}
+.nazivikone{
+    text-wrap: wrap;
+    font-size: large;
+    color: rgb(0, 0, 0);
+    text-shadow: -1px 1px 0 white, 
+                  1px 1px 0 #ffffff, 
+                  1px -1px 0 #ffffff, 
+                -1px -1px 0 #ffffff; 
+}
+.opisikone{
+    width: 250px;
+}
+.karticaprodavnica{
+    padding: 50px 0 50px 30px;
+    
+}
+#kupidugme{
+    border-radius: 4px;
+    background: linear-gradient(to right, #ff8400, #ff0000);
+    border: none;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 15px;
+    padding: 16px;
+    width: 100px;
+    transition: all 0.5s;
+    cursor: pointer;
+    margin: 36px;
+    box-shadow: 0 30px 40px -8px rgba(0, 0, 0,.7);
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+}
+#kupidugme{
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+}
+#kupidugme:after {
+    
+    content: '»';
+    position: absolute;
+    opacity: 0;  
+    top: 14px;
+    right: -20px;
+    transition: 0.5s;
+}
+#kupidugme:hover{
+    transform: scale(1.3);
+    padding-right: 24px;
+    padding-left:8px;
+}
+#kupidugme:hover:after {
+    opacity: 1;
+    right: 10px;
+}
+footer{
+    
+    padding: 2rem;
+    background-color: #000000;
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+footer a{
+    color: #ffffff;
+    transition: color 0.4s ease-in;
+    padding: 0.2rem;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+   
+}
+footer a:hover{
+    color: rgb(255, 0, 0);
+    text-decoration: none;
+    transition: 0.2s;
+}
+footer p{
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+    color: #ffffff;
+    text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+}
+.blogslika{
+    width: 200px;
+    display: inline-block;
+}
+.blogdiv{
+    background: linear-gradient(to right, #ff9900, #ffee00);
+    padding:10px;
+    margin:10px;
+    
+   
+}
+.blognaslov{
+    display:inline-block;
+    width:75%;
+    vertical-align:top;
+    padding: 0px 20px;
+    
+}
+.blognaslov span{
+  padding:  5px;
+  color:white;
+  text-shadow: -1px 1px 0 #000, 
+                  1px 1px 0 #000, 
+                  1px -1px 0 #000, 
+                 -1px -1px 0 #000; 
+
+ }
+ .blognaslov p:nth-child(1){
+    color:rgb(0, 0, 0);
+    font-weight: bold;
+    margin:0px 0 10px 0;
+}
+.receptidiv{
+    padding: 50px 0 0 70px;
+}
+.receptcard{
+    margin-left: 20px;
+    padding: 20px 20px 0 20px;
+}
+.naslovrecept{
+    display: block;
+    text-align: center;
+    padding-bottom: 10px;
+    font-size: 16pt;
+    font-weight: bold;
+}
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-thumb {
+  
+    background-color: rgb(255, 255, 255);
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #ff9900;
+}
+#mapalista a:hover{
+    color: red;
+    text-decoration: none;
+}
+.img-thumbnail:hover{
+    border: solid 4px red;
+    
+}
